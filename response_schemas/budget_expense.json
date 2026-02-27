@@ -1,0 +1,15 @@
+{
+  "agent_name": "Budget & Expense Agent",
+  "agent_id": "69a13ede356416effea7bfb6",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "income_analysis": "string",
+    "expense_breakdown": "string",
+    "optimization_opportunities": "string",
+    "recommended_budget": "string",
+    "impact_projections": "string"
+  },
+  "is_manager": false
+}

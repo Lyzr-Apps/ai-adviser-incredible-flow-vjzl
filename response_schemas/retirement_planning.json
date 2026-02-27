@@ -1,0 +1,15 @@
+{
+  "agent_name": "Retirement Planning Agent",
+  "agent_id": "69a13ede2ffb8028d20a208d",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "current_assessment": "string",
+    "projections": "string",
+    "recommended_strategy": "string",
+    "gap_analysis": "string",
+    "action_items": "string"
+  },
+  "is_manager": false
+}

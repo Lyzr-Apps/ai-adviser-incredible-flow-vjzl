@@ -1,0 +1,15 @@
+{
+  "agent_name": "Investment Analyst Agent",
+  "agent_id": "69a13edee7aca51c75048290",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "market_context": "string",
+    "recommended_allocation": "string",
+    "specific_vehicles": "string",
+    "risk_considerations": "string",
+    "next_steps": "string"
+  },
+  "is_manager": false
+}

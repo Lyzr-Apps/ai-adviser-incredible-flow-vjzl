@@ -1,0 +1,15 @@
+{
+  "agent_name": "Tax Optimization Agent",
+  "agent_id": "69a13ede2ffb8028d20a208f",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "tax_profile": "string",
+    "deduction_strategy": "string",
+    "account_optimization": "string",
+    "tax_credits": "string",
+    "estimated_savings": "string"
+  },
+  "is_manager": false
+}

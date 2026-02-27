@@ -1,0 +1,26 @@
+{
+  "agent_name": "Advisory Coordinator",
+  "agent_id": "69a13ef29269691e86548697",
+  "description": "Analyzes advisor queries, routes to appropriate specialist sub-agents based on financial domain, aggregates their outputs into a unified advisory response",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "investment_strategy": "string",
+    "retirement_plan": "string",
+    "budget_analysis": "string",
+    "tax_optimization": "string",
+    "cross_domain_insights": "string",
+    "next_steps": "string"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "investment_strategy": "sample string",
+    "retirement_plan": "sample string",
+    "budget_analysis": "sample string",
+    "tax_optimization": "sample string",
+    "cross_domain_insights": "sample string",
+    "next_steps": "sample string"
+  }
+}

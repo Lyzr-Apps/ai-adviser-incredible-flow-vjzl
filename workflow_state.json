@@ -1,0 +1,73 @@
+{
+  "workflow": "WealthWise AI Financial Advisory Assistant",
+  "pattern": "manager-subagent",
+  "agents": {
+    "manager": {
+      "agent_id": "69a13ef29269691e86548697",
+      "name": "Advisory Coordinator",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "is_manager": true,
+      "managed_agents": [
+        "69a13edee7aca51c75048290",
+        "69a13ede2ffb8028d20a208d",
+        "69a13ede356416effea7bfb6",
+        "69a13ede2ffb8028d20a208f"
+      ]
+    },
+    "sub_agents": [
+      {
+        "agent_id": "69a13edee7aca51c75048290",
+        "name": "Investment Analyst Agent",
+        "provider": "perplexity",
+        "model": "sonar-pro"
+      },
+      {
+        "agent_id": "69a13ede2ffb8028d20a208d",
+        "name": "Retirement Planning Agent",
+        "provider": "openai",
+        "model": "gpt-4.1"
+      },
+      {
+        "agent_id": "69a13ede356416effea7bfb6",
+        "name": "Budget & Expense Agent",
+        "provider": "openai",
+        "model": "gpt-4.1"
+      },
+      {
+        "agent_id": "69a13ede2ffb8028d20a208f",
+        "name": "Tax Optimization Agent",
+        "provider": "openai",
+        "model": "gpt-4.1"
+      }
+    ]
+  },
+  "agent_ids": [
+    "69a13ef29269691e86548697",
+    "69a13edee7aca51c75048290",
+    "69a13ede2ffb8028d20a208d",
+    "69a13ede356416effea7bfb6",
+    "69a13ede2ffb8028d20a208f"
+  ],
+  "primary_agent_id": "69a13ef29269691e86548697",
+  "workflow_nodes": [
+    {"id": "input_node", "type": "Input", "label": "Advisor Query", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Advisory Coordinator", "nodeCategory": "agent"},
+    {"id": "investment_agent", "type": "Agent", "label": "Investment Analyst Agent", "nodeCategory": "agent"},
+    {"id": "retirement_agent", "type": "Agent", "label": "Retirement Planning Agent", "nodeCategory": "agent"},
+    {"id": "budget_agent", "type": "Agent", "label": "Budget & Expense Agent", "nodeCategory": "agent"},
+    {"id": "tax_agent", "type": "Agent", "label": "Tax Optimization Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Advisory Response", "nodeCategory": "end"}
+  ],
+  "workflow_edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "investment_agent"},
+    {"source": "manager_agent", "target": "retirement_agent"},
+    {"source": "manager_agent", "target": "budget_agent"},
+    {"source": "manager_agent", "target": "tax_agent"},
+    {"source": "investment_agent", "target": "output_node"},
+    {"source": "retirement_agent", "target": "output_node"},
+    {"source": "budget_agent", "target": "output_node"},
+    {"source": "tax_agent", "target": "output_node"}
+  ]
+}
